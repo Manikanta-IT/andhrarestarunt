@@ -1,0 +1,236 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+
+}
+.parent{
+    height: 100vh;
+   
+}
+
+.header{
+    background-color: rgb(158, 75, 97);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 15%;
+   text-align: center;
+   gap: 39px;
+}
+.menu>a:hover{
+    color: white;
+
+}
+.header a>img{
+    height: 50px;
+    margin-right:500px;
+}
+.menu>a{
+    gap: 30px;
+    text-decoration: none;
+    margin-right: 35px;
+    color: rgb(10, 1, 7);
+    
+    
+   
+}
+.main1{
+    background-color: rgb(86, 70, 39);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 45%;
+    background-image: url(Spicyandhraflavors.png);
+    background-size:cover ;
+    background-repeat: no-repeat;
+    background-position: 0%;   
+    gap: 10px;
+}
+.main1 input{
+    width: 500px;
+    padding: 10px;
+    border: 2px solid #ff6600;
+    outline: none;
+    
+
+}
+.main1 button{
+    width: 80px;
+    height: 10%;
+    text-align: center;
+    background-color: rgb(10, 0, 0);
+    color: white;
+    text-decoration: none;
+    
+
+
+}
+.main1 button:hover{
+    background-color: coral;
+}
+.main2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+    background-color: #f5f5f5;
+}
+
+.main2 h1{
+    font-size: 50px;
+    margin-bottom: 40px;
+}
+.imges div{
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-left: 10px;
+    margin-top: -10px;
+    
+   
+
+}
+.imges .img1 img{
+    height: 350px;
+    border: 2px solid rgba(99, 93, 93, 0.607);
+    border-radius: 15px;
+
+}
+.imges .img2 img{
+    height: 350px;
+    border: 2px solid rgba(86, 82, 82, 0.607);
+    border-radius: 15px;
+}
+.imges .img3 img{
+    height: 350px;
+    border: 2px solid rgba(77, 72, 72, 0.607);
+    border-radius: 15px;
+}
+.h3elements{
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+.h1{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    font-size: 30px;
+    margin-bottom: 100px;
+}
+.fooditems{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    
+}
+.fooditems p{
+    text-align: center;
+    
+
+    
+
+}
+.fooditems h4{
+    text-align: center;
+    margin-left: 2px;
+}
+.fooditems button{
+    background-color: #141414;
+    cursor: pointer;
+    padding: 5px;
+    color: white;
+    border: none;
+    margin-left: 150px;
+}
+button:hover {
+  background-color: #059862;
+}
+
+.fooditems .item1 img {
+    height: 350px;
+    border-radius:20px;
+    
+}
+.fooditems .item2 img{
+    height: 350px;
+    border-radius:20px;
+}
+.fooditems .item3 img{
+    height: 350px;
+    width: 400px;
+    border-radius:20px;
+}
+
+.fooditems .item4 img{
+  
+    height: 350px;
+    border-radius:20px;
+}
+.fooditems .item5 img{
+   
+    height: 350px;
+    border-radius:20px;
+}
+.fooditems .item6 img{
+    width: 400px;
+    height: 350px;
+    border-radius:20px;
+
+}
+.fooditems .item7 img{
+   
+    height: 350px;
+    border-radius:20px;
+}
+.fooditems .item8 img{
+   width: 400px;
+    height: 350px;
+    border-radius:20px;
+}
+.fooditems .item9 img{
+   
+    height: 350px;
+    border-radius:20px;
+}
+.main3{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    
+    
+}
+.main3 .linked img{
+     margin-top: 200px;
+     margin-right: 60px;
+     height: 700px;
+}
+.main3 .insta img{
+     margin-top: 800px;
+     margin-right: 60px;
+}
+.main3 .twit img{
+     margin-top: 800px;
+     margin-right: 60px;
+}
+.footer {
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 300px;
+
+}
+.footer a{
+    color: orange;
+    text-decoration: none;
+
+}
+.footer a:hover{
+    color: green;
+}
